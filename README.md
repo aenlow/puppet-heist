@@ -24,10 +24,10 @@ Use Chrome or Edge on a computer, with headphones.
 
 It is a web page. It installs nothing, asks for no account, and can't touch files on anyone's computer. The only permission it asks for is your microphone, and only for playing with friends.
 
-- Voices go straight from player to player. Nothing is recorded or uploaded. One monster repeats short bits of what you said; those stay in memory while you play, and you can switch that off in Settings, Sound.
+- Voices go straight from player to player whenever they can. If two networks won’t connect directly, a relay server passes the sound along, encrypted, so the relay can’t listen in. Nothing is recorded. One monster repeats short bits of what you said; those stay in memory while you play, and you can switch that off in Settings, Sound.
 - Only people in your room can hear you. Once everyone is in, untick **Let new friends in** (press Esc) to lock the room.
 - Like any game where players connect directly, people in your room could find out your internet address. Share room links with friends, not in public.
-- A free public service, PeerJS, introduces the players to each other. It never gets your voice or your save.
+- A free public service, PeerJS, introduces the players to each other and runs that relay. A Google server helps each browser work out its own address. Neither gets your save, and neither can hear you.
 
 ## Found a bug?
 

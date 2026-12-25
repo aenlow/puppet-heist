@@ -1,5 +1,5 @@
 self.PUPPET_ONLINE=1;
 // if something is missing, say so on the screen instead of showing nothing
 (function(){var L=function(t){var e=document.getElementById('load');if(e){e.textContent=t}};self.puppetMissing=function(f){self.puppetBroken=f;L('A game file is missing: '+f+'. Check that everything from the zip was uploaded, then refresh.')};
-addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='SCRIPT'){puppetMissing(t.getAttribute('src').split('?')[0]);return}if(e.message&&!self.heist&&!self.puppetBroken)L('The game could not start: '+e.message)},true);
+addEventListener('error',function(e){var t=e.target;if(t&&t.tagName==='SCRIPT'){puppetMissing(String(t.getAttribute('src')||'a script').split('?')[0]);return}if(e.message&&!self.heist&&!self.puppetBroken)L('The game could not start: '+e.message)},true);
 setTimeout(function(){if(!self.heist&&!self.puppetBroken)L('Still loading. The first time can take a minute on slow internet.')},15000)})();
