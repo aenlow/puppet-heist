@@ -12,13 +12,22 @@ There is nothing to build.
 4. Open **Settings**, then **Pages**. Under Source choose **Deploy from a branch**. Under Branch choose **main** and **/ (root)**, then click **Save**.
 5. After a minute or two, open `https://YOUR-USERNAME.github.io/puppet-heist/`.
 
-The top level of the repository should show `index.html`, `game.js` and a `data` folder.
+The top level of the repository should show `index.html`, `start.js`, `game.js`, `peerjs.min.js` and a `data` folder.
 
 ## Play with friends
 
-Up to four players. One person clicks **Play with friends**, then **Host a new run**, and sends the invite link. Press Esc in the game to copy the link again. The host has to keep the game open.
+Up to four players. One person clicks **Play with friends**, then **Host a new run**, and sends the invite link. Press Esc in the game to copy the link again. The host has to keep the game open. Everyone needs the same version, so refresh after an update.
 
 Use Chrome or Edge on a computer, with headphones.
+
+## Is it safe?
+
+It is a web page. It installs nothing, asks for no account, and can't touch files on anyone's computer. The only permission it asks for is your microphone, and only for playing with friends.
+
+- Voices go straight from player to player. Nothing is recorded or uploaded. One monster repeats short bits of what you said; those stay in memory while you play, and you can switch that off in Settings, Sound.
+- Only people in your room can hear you. Once everyone is in, untick **Let new friends in** (press Esc) to lock the room.
+- Like any game where players connect directly, people in your room could find out your internet address. Share room links with friends, not in public.
+- A free public service, PeerJS, introduces the players to each other. It never gets your voice or your save.
 
 ## Found a bug?
 
