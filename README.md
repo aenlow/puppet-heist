@@ -8,11 +8,11 @@ There is nothing to build.
 
 1. Create a **public** repository named `puppet-heist`, with nothing in it.
 2. Unzip `puppet-heist.zip` and open the `puppet-heist` folder.
-3. Select **everything inside it** (the `data` folder too), not the folder itself. Drag it onto **uploading an existing file**, then click **Commit changes**.
+3. Select **everything inside it**, not the folder itself. Drag it onto **uploading an existing file**, then click **Commit changes**.
 4. Open **Settings**, then **Pages**. Under Source choose **Deploy from a branch**. Under Branch choose **main** and **/ (root)**, then click **Save**.
 5. After a minute or two, open `https://YOUR-USERNAME.github.io/puppet-heist/`.
 
-The top level of the repository should show `index.html`, `start.js`, `game.js`, `peerjs.min.js` and a `data` folder.
+To update later, drag everything from the new zip in the same way. All the files sit side by side, with no folders. If your repository still has a `data` folder from an older version, the game no longer uses it.
 
 ## Play with friends
 
