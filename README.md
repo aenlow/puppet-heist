@@ -1,24 +1,17 @@
 # Puppet heist
 
-A first-person co-op horror comedy that runs in the browser. You are a puppet. Rob the puppet maker, and don't let him snip you.
+![A wooden puppet on strings, alone in a spotlight](share.jpg)
 
-## Put it online with GitHub Pages
+### [Play it now, free, in your browser](https://aenlow.github.io/puppet-heist/)
 
-There is nothing to build.
+You are a puppet. Rob the puppet maker in the dark, alone or with up to three friends, and don't let him snip you. Your friends can hear you. So can he.
 
-1. Create a **public** repository named `puppet-heist`, with nothing in it.
-2. Unzip `puppet-heist.zip` and open the `puppet-heist` folder.
-3. Select **everything inside it**, not the folder itself. Drag it onto **uploading an existing file**, then click **Commit changes**.
-4. Open **Settings**, then **Pages**. Under Source choose **Deploy from a branch**. Under Branch choose **main** and **/ (root)**, then click **Save**.
-5. After a minute or two, open `https://YOUR-USERNAME.github.io/puppet-heist/`.
-
-To update later, drag everything from the new zip in the same way. All the files sit side by side, with no folders. If your repository still has a `data` folder from an older version, the game no longer uses it.
+- Works in Chrome or Edge on a computer with a keyboard and mouse. Wear headphones.
+- Nothing to install and no account.
 
 ## Play with friends
 
-Up to four players. One person clicks **Play with friends**, then **Host a new run**, and sends the invite link. Press Esc in the game to copy the link again. The host has to keep the game open. Everyone needs the same version, so refresh after an update.
-
-Use Chrome or Edge on a computer, with headphones.
+One person clicks **Play with friends**, then **Host a new run**, and sends the invite link. Press Esc in the game to copy the link again. The host has to keep the game open. Everyone needs the same version, so refresh after an update.
 
 ## Is it safe?
 
@@ -33,6 +26,12 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 
 Press Esc and click **Copy bug report**.
 
+## Updating this page
+
+Drag everything from the new zip onto **Add file, Upload files**, then click **Commit changes**. All the files sit side by side, with no folders. If there is still a `data` folder from an older version, the game no longer uses it. If you move the game to a different address, the picture people see when you share the link has to be pointed at the new one.
+
 ## Libraries
 
 [three.js](https://threejs.org) and [PeerJS](https://peerjs.com), both MIT licensed. Fonts: Caveat Brush, Bowlby One and Oswald, SIL Open Font License.
+
+The game itself, with its art, sounds and code, is not open source. All rights reserved.
