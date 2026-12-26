@@ -6,7 +6,7 @@
 
 You are a puppet. Rob the puppet maker in the dark, alone or with up to three friends, and don't let him snip you. Your friends can hear you. So can he.
 
-- Works in Chrome or Edge on a computer with a keyboard and mouse. Wear headphones.
+- Works in Chrome or Edge on a computer, with a keyboard and mouse or a controller. Wear headphones.
 - Nothing to install and no account.
 - There is a casino hidden in the theatre. It only ever uses the game’s pretend money. Nothing in the game can be bought with real money.
 
@@ -36,4 +36,8 @@ Drag everything from the new zip onto **Add file, Upload files**, then click **C
 
 [three.js](https://threejs.org) and [PeerJS](https://peerjs.com), both MIT licensed. Fonts: Caveat Brush, Bowlby One and Oswald, SIL Open Font License.
 
-The game itself, with its art, sounds and code, is not open source. All rights reserved.
+## Sounds
+
+The music and many sound effects are made from recordings their makers released into the public domain (CC0), changed and mixed for this game. Thanks to: [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) by Versilian Studios and Sam Gossner, [Kenney](https://kenney.nl), and on OpenGameArt rubberduck, OwlishMedia, TokyoGeisha, AntumDeluge, HappiiGamer, Timopy, SketchMan3, zeroisnotnull, eXpl0it3r and themightyglider.
+
+The game itself, with its art, music, writing and code, is not open source. All rights reserved. The CC0 recordings above stay free for everyone.
