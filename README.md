@@ -29,6 +29,26 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 30</b>, December 27, 2026: No strings attached</summary>
+
+**New**
+- **No strings attached** is in the main menu. Two to four players. Everyone gets one turn as the puppet maker, in a random order, and the scores are read out at the end.
+- As him, whatever you aim at is what you cut off: an arm, the legs, the head (that takes two goes), or the top string. A puppet with its top string cut can’t climb or swing.
+- He has five tricks on the number keys: borrow a friend’s voice, play dead on a coat rack, set traps, leave a fake arm lying around, and turn the lights out in one room.
+- Puppets can sew each other up by standing still together. On your own, find a spool of thread or use the glue pot.
+- Two puppets crouching behind him can tie his shoelaces together. One can sneak up and take his scissors, and he has to go and find another pair.
+- The last puppet standing gets faster, but he can hear your heartbeat.
+- A rough guess of what’s on the pad shows next to the team’s money. The real number still waits for the hand.
+
+**Fixed**
+- Things no longer lose value or break when they land on the pad.
+- Things left on the edge of the pad now count. It has a low wall on three sides, and the front is open.
+- The button stands further from the pad, and its sign faces you.
+- You could be asked to pick up the player who was him.
+
+</details>
+
+<details>
 <summary><b>Version 29</b>, December 27, 2026: the giant hand, and playing as him</summary>
 
 **New**
