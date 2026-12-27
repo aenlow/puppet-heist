@@ -24,9 +24,204 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 - Like any game where players connect directly, people in your room could find out your internet address. Share room links with friends, not in public.
 - A free public service, PeerJS, introduces the players to each other and runs that relay. A Google server helps each browser work out its own address. Neither gets your save, and neither can hear you.
 
+## What’s changed
+
+Every version, newest first. Click one to open it.
+
+<details open>
+<summary><b>Version 29</b>, December 27, 2026: the giant hand, and playing as him</summary>
+
+**New**
+- The drop-off works differently. Pile loot on the pad, then press the red button. A giant wooden puppet hand slaps it flat, and only then do you see what it was worth.
+- Anyone standing on the pad gets flattened too, and spends the rest of the night as a pancake, a noodle, mostly head, or worse. He can be flattened as well.
+- Play as him: with two or more players, one of you can be the puppet maker for a night and hunt the others. Nothing you lose that night counts.
+- The puppet shop is a real shop you walk into, with a shopkeeper.
+- He has moods. Some nights he’s nosy, patient, jumpy or tired. He also stops to stare from doorways, and sometimes only pretends to leave.
+- A receipt at the end of each night, and connection speed in the pause menu.
+
+**Fixed**
+- Gaps between walls in the lobby, the bowling alley and the disco.
+- Rails, trims, pictures and shelves that went through each other.
+- Levers and chutes that could end up on top of the way out.
+- Pressing Esc twice goes straight back into the game, with no extra click.
+
+**Changed**
+- All the voices are redone, and there are 13 to pick from.
+
+</details>
+
+<details>
+<summary><b>Version 28</b>, December 27, 2026: the house looks right from outside</summary>
+
+- The main building is one solid house from the garden, instead of flat pieces with gaps.
+- Closed the gaps around the openings you swing through.
+- More sandbags, and they break loot as well as flattening people.
+- The fuse box flickers the lights on and blinds him for a few seconds. On power cut nights every building has one.
+- Loose noses, hats, hips and ribs on the puppets are attached again.
+- Big plants, fireworks and pillars no longer start inside other things.
+
+</details>
+
+<details>
+<summary><b>Version 27</b>, December 27, 2026: reasons to keep playing</summary>
+
+- A book of tricks with 30 dares to pull off, and double stars that change every week.
+- Puppet school: lessons you can take again and again.
+- Pick how mean he is: Sleepy, Mean or Cruel.
+- He wears the parts he cuts off you on his belt, until you steal them back.
+- Falling chandeliers hurt you and break loot, and getting caught spills your bag.
+- New puppets and hats, and a smarter Copycat.
+- Everybody can buy every part.
+- You can hear and talk in every room and menu, and see who is talking.
+- Bug reports include what your friends’ games saw.
+
+</details>
+
+<details>
+<summary>Older versions, December 24 to 26, 2026</summary>
+
+<details>
+<summary><b>Version 26</b>, December 26: graphics cards</summary>
+
+- The menu tells you if your browser isn’t using your graphics card, and how to switch it on.
+- The frame counter shows the truth, including the slowest moment.
+- Visual fixes, including the blank melon.
+
+</details>
+
+<details>
+<summary><b>Version 24</b>, December 26: smoother</summary>
+
+- Less stutter the first time you walk into a room.
+- Flat things no longer flicker.
+- Tidied up the stage and the microphone cord.
+
+</details>
+
+<details>
+<summary><b>Version 23</b>, December 26: the garden, and things that go wrong</summary>
+
+- A garden with a shed, a greenhouse and a chapel to rob.
+- Chandeliers you can drop, a cellar you can flood, and fireworks.
+- Nights where one of you secretly works for him, with a vote afterwards.
+- Cursed loot that talks. Snow, fog and storms.
+- The play of the night, acted out before you go home. You can save it as a video.
+- Quick shouts, chair races, a photo booth and tomatoes.
+- The whole game can be played with a controller.
+- All the sounds were redone.
+
+</details>
+
+<details>
+<summary><b>Version 22</b>, December 26: the old theatre</summary>
+
+- The lobby is an old theatre with a disco, a bowling alley and other hidden rooms.
+- A casino with roulette, blackjack and hold’em. Pretend money only.
+- One shared pot of money for the team.
+- Things bump, tumble, chip and smash.
+- Sandbags to drop on people.
+- A playable tutorial, and new puppets.
+- You can no longer walk through the stair railings.
+
+</details>
+
+<details>
+<summary><b>Version 21</b>, December 25: bigger buildings, fairer chases</summary>
+
+- Bigger buildings.
+- Only one thing hunts you at a time, with time to breathe in between.
+- Bets the team can make before a job.
+- Loot that misbehaves, and a shelf of everything you’ve stolen.
+- He no longer gets stuck on the ramp between floors.
+
+</details>
+
+<details>
+<summary><b>Version 20</b>, December 25</summary>
+
+- The controls card closes with the same key that opens it.
+
+</details>
+
+<details>
+<summary><b>Version 19</b>, December 25: heavy things</summary>
+
+- Pianos and suits of armor are really heavy, and stop at walls and doors.
+- What you carry hangs from your own strings.
+- Everybody readies up before a job.
+- Dark basements with a fuse box to find.
+- New kinds of night, including one where he’s asleep.
+
+</details>
+
+<details>
+<summary><b>Version 18</b>, December 25: a second floor</summary>
+
+- Every building has two floors, with a laundry chute, a dumbwaiter or an elevator between them.
+- Fishing rod, umbrella and whoopee cushion.
+- Moths that eat your string, and a ballerina who watches you move.
+- Clearer voices, sound captions, clips and evidence photos.
+
+</details>
+
+<details>
+<summary><b>Version 17</b>, December 25</summary>
+
+- Fixed the worm dance.
+- The page says so if a file is missing or left over from an older version.
+
+</details>
+
+<details>
+<summary><b>Version 16</b>, December 25: dances and secret jobs</summary>
+
+- A wheel of dances and emotes.
+- A secret job for each player.
+- “Go easy on me”, for people who don’t play much.
+- Music that switches on the beat.
+
+</details>
+
+<details>
+<summary><b>Version 14</b>, December 24: parts you can lose</summary>
+
+- Strange body parts to buy, lose and steal back.
+- Upgrades the whole crew chips in for.
+- A run of five nights, then one last heist at his place.
+- The piano tuner, who is blind and hears everything, your microphone included.
+- Huge loot that takes two of you to carry.
+- You can haunt the house after you’re out.
+- Everything other players send is checked before the game uses it.
+
+</details>
+
+<details>
+<summary><b>Version 13</b>, December 24</summary>
+
+- Upgrades, tools and hiding matter more.
+- A rat that lives on the ceiling rails and chews your string.
+
+</details>
+
+<details>
+<summary><b>Version 10</b>, December 24: the first one on this page</summary>
+
+- Up to four players online, with an invite link.
+- Voice chat you hear by distance, with a voice changer. He can hear it too.
+- The Copycat, who repeats what you say.
+- A lobby between nights, a wardrobe and a map that fills in as you go.
+
+</details>
+
+</details>
+
 ## Found a bug?
 
-Press Esc and click **Copy bug report**.
+1. Press Esc and click **Copy bug report**. If you’re playing with friends, the host’s copy has everyone’s side in it.
+2. Paste it to whoever sent you the game, and add a line at the top about what you were doing.
+3. Send a screenshot if it’s something you can see.
+
+The report only goes where you paste it. It lists your browser, your graphics card and what the game was doing, and the names of the players in the room.
 
 ## Updating this page
 
