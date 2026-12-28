@@ -29,6 +29,25 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 31</b>, December 28, 2026: swaps, softer landings and an easier start alone</summary>
+
+**New**
+- You can take things back out of your bag. With empty hands, press E and the cheapest thing comes out. With a full bag, E swaps what you’re holding for the cheapest thing inside.
+- **Play alone** starts in the theatre lobby, so you can pick your job first.
+- The goal is lower when you play alone (about half on night 1) and a little lower for two players on the first nights.
+
+**Fixed**
+- Putting something down with a click lowers it on your strings and never damages it. Throwing still does.
+- The marker for a lost arm shows the door to go through, not a spot behind the walls. The compass says how far it is on foot, and the map shows the stairs when it’s on another floor.
+- Strings are tied to the thing you’re carrying, on the side of the hand that holds them.
+- The guess of what’s on the pad no longer covers the bag.
+- Curtains hang clear of the window frame and the sill, and from the rod.
+- Empty boxes no longer say “One old button”. There never was one.
+- The lowest frame rate leaves out loading and switching tabs, and the counter says when your screen is the limit.
+
+</details>
+
+<details>
 <summary><b>Version 30</b>, December 27, 2026: No strings attached</summary>
 
 **New**
