@@ -30,6 +30,27 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 36</b>, December 29, 2026: the night carries on without the host, rooms with corridors and alcoves, and strange little scenes</summary>
+
+**New**
+- **The host can leave.** The night doesn’t end any more: a friend takes over right where you were, with the same building, the same loot, bags, money and strings. Everybody else follows by themselves. The one who left can come back with the new room code, which is on the screen before leaving.
+- **Your spot is held.** If somebody’s internet drops or they refresh the page, their puppet hangs there with everything in its bag, nobody can hurt it, and it’s theirs again when they’re back. Refresh by accident and the menu offers the way straight back in.
+- **Rooms with a shape.** Long rooms are now passages with thick corners and deep alcoves, and big rooms are split by wide archways. Every map has them, in different places.
+- **Little scenes** he left behind, two or three a night, six kinds: a tea party with one cushion free, a class learning to sit still, a line for repairs, a very sad birthday. Look around.
+- **The whole night in numbers.** Hold Tab in the theater after a job: what everyone stole, broke and knocked over, who was spotted most, and what went into the pot.
+- **Much faster start.** The first load before the menu went from about 18 MB to 7 MB. The sounds arrive behind the menu.
+- **Shapes as well as colors** for each player: circle, square, triangle, diamond. On name tags, the map, the lists and the chat.
+- **A volume for the surroundings** in Settings, Sound: rain, wind and room hum. Turn it down to hear footsteps better.
+- The friends list in the Esc menu says who the host is, and who lost the connection.
+
+**Fixed**
+- No lamp hangs inside a pillar.
+- Settings fit on small screens and scroll.
+- “Theater” is spelled the same way everywhere.
+
+</details>
+
+<details>
 <summary><b>Version 35</b>, December 29, 2026: your puppet talks, rooms that misbehave, and a much sillier him</summary>
 
 **New**
