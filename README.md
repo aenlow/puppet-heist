@@ -29,6 +29,32 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 33</b>, December 29, 2026: your strings are your health, a faster ride home, and rooms that make sense</summary>
+
+**New**
+- Your strings are your health now, and nobody loses an arm any more. You have four. When he gets you he cuts one, and that arm or your legs go limp until it’s tied back on. The little puppet in the corner shows which ones are left.
+- Friends tie each other up: stand still next to each other for three seconds. Alone, hide and tie it yourself, or find a spool of thread and do it anywhere, quicker.
+- When the last string goes you fold up in a heap. A friend can stand over you for six seconds to get you back on your feet, or carry you to a pad to get every string back.
+- 15 new pieces of furniture (toilet stalls, washstands, kitchen counters, bedside tables, coat stands, tea trolleys, a gramophone, an easel, a bird cage and more) and 5 new things to steal: a toaster, a telephone, a typewriter, an accordion and a cuckoo clock.
+- First time playing alone, the game offers you the tutorial, once.
+- **Back to the menu** and **End for everyone** ask if you’re sure, and tell you what happens to your run and your friends.
+
+**Changed**
+- Calling the ride takes less than a second. Hold E anywhere near the pad or its button, with anything in your hands, and a bar shows how far you are. Letting go for a moment doesn’t start it over, and loot still waiting on the pad counts toward the goal. If he’s close, the bell makes him jump.
+- Rooms are furnished like rooms. Kitchens have their counters in one line, bathrooms have a stall or a tub and one sink, bedrooms have a bed with a table next to it, and studies have a desk with a chair. No more toilets in the middle of the floor or two of the same thing side by side.
+- You start in the theatre facing the jobs.
+- Menus grow on big screens, the host card fits on a laptop, and the end screen shows how you did first, with a button back to the menu.
+
+**Fixed**
+- Every piece of every building was checked against every other piece. Trap ropes run over pulleys to what they hold up, candles and lamps stand on something, no stained glass in a doorway you swing through, nothing pokes through the trim, no pictures behind the drop-off boards, and the lobby ceiling stays out of the bowling room.
+- The show lever goes the right way, has one ball, and isn’t hidden behind the stage curtain.
+- Big things push a closing door open instead of going through it.
+- Titles, hints and the map no longer lie on top of each other, and lobby hints don’t follow you into the first night.
+- The game gives back all the memory of old maps. Before, a long evening slowly made it heavier.
+
+</details>
+
+<details>
 <summary><b>Version 32</b>, December 28, 2026: being out is fun now, and you can get away from him</summary>
 
 **New**
