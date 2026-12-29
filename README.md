@@ -29,6 +29,30 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 32</b>, December 28, 2026: being out is fun now, and you can get away from him</summary>
+
+**New**
+- When you’re out, you watch a friend. Right click goes to the next one, and walking flies you off so you can haunt the place like before.
+- Hold E to speak out of your own head for a few seconds. Friends near it hear you, and so does the old man. Press Space while you do it and your head hops.
+- A card shows who else is out and what you can do. Players who are out always hear each other. The living only hear you through your head.
+- You can take a part back off his belt. Walk up behind him and grab it, yours or a friend’s. He feels it and turns around, so run.
+
+**Changed**
+- You can get away from him. He loses you sooner when you’re out of sight, hiding works if he didn’t see you climb in, and he runs out of breath in a long chase.
+- He leaves everyone alone for longer after he gets somebody, and normal talking carries less far. Yelling still brings him.
+- What you were carrying drops at your feet when he gets you, and nothing breaks or loses value.
+- Rooms are more mixed. Every kind of furniture has a limit per room, so no more ten chests or ten toilets.
+
+**Fixed**
+- Toilets, tubs, bottles, lampshades, candles, columns and about 40 other things had holes you could see the floor through. All of them are solid now.
+- Hedges have all their leaves.
+- The mouse is held in Chrome, Edge and Brave even when the browser refuses the first time, and the game tells you to click when it isn’t. Before, you could end up playing with a loose cursor at the top of the screen.
+- Plants, stage scenery, ladders and chairs no longer go into walls or other furniture. Rugs, papers and loose boards no longer lie through each other, and stove pipes no longer cross windows.
+- If a voice call drops, or someone leaves and comes back, the game calls them again until everyone is heard. The bug report says when somebody has no microphone.
+
+</details>
+
+<details>
 <summary><b>Version 31</b>, December 28, 2026: swaps, softer landings and an easier start alone</summary>
 
 **New**
