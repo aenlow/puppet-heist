@@ -21,8 +21,6 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 - Voices go straight from player to player whenever they can. If two networks won’t connect directly, a relay server passes the sound along, encrypted, so the relay can’t listen in. Nobody’s voice is ever recorded. One monster repeats short bits of what you said; those stay in memory while you play, and you can switch that off in Settings, Sound.
 - You can turn on **Clips** in Settings. Then one key saves the last few seconds as a video on your own computer. It has the game’s picture and sound, never anyone’s voice, and it isn’t sent anywhere.
 - Only people in your room can hear you. Once everyone is in, untick **Let new friends in** (press Esc) to lock the room.
-- Like any game where players connect directly, people in your room could find out your internet address. Share room links with friends, not in public.
-- A free public service, PeerJS, introduces the players to each other and runs that relay. A Google server helps each browser work out its own address. Neither gets your save, and neither can hear you.
 
 ## What’s changed
 
