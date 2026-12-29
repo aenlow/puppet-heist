@@ -29,6 +29,34 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 34</b>, December 29, 2026: goofier puppets, real falls, silly loot, and last nights you can win alone</summary>
+
+**New**
+- Puppets run like idiots. There are five ways to run (windmill arms, arms trailing behind, knees to the chin, the penguin, and pure noodles) and your puppet has its own. When he’s right behind you, both arms go up and you look over your shoulder.
+- Sneaking is overdramatic tiptoeing with your paws up. Heavy loot makes you lean back and stagger, stopping hard from a sprint has you windmilling on your heels, and out of breath means hanging there wheezing.
+- You really fall over now, forward or backward, with arms and legs flopping, a bounce, and a clumsy climb back up. You feel it through your own eyes too: the room tips over. If your computer is set to reduce motion, it tips a lot less.
+- Run flat out into a wall and you bonk your nose.
+- Faces: huge shocked eyes when something breaks, darting eyes and chattering teeth when he’s near, a smug eyebrow when you get paid or carry something expensive. Some puppets just go completely blank.
+- Wardrobe: a chicken suit, a businessman, enormous sunglasses, a stick-on moustache, a nose with glasses and moustache, and three tiny hats.
+- Silly loot, two or three a night: a golden toilet seat, a giant cheese wheel, an expensive garden gnome, a diamond-encrusted rubber duck, the world’s smallest violin, a “genuine” priceless egg, one potato worth more than a diamond, and a suspicious briefcase. Nobody knows what’s in the briefcase until it’s sold.
+- After every payout you see how much is left to go.
+
+**Changed**
+- The hand never gives real money a thumbs down any more.
+- Tying strings uses thread, everywhere the same way. Thread you find goes in your toolbar, and the number there is what you have. Standing still uses one, and hiding pulls one out of the lining, once per hiding place. A friend next to you still ties you up for free.
+- The last nights are fairer alone: smaller goals, he backs off for longer after he cuts a string, the house calms down over time, you drag big things better, and the winch reaches 70 meters.
+- The Copycat visits less, talks half as much, leaves when you hide and never waits by your hiding place. Stare at it and it freezes, then gives up. Nothing can bite you for four seconds after you climb out.
+- Room codes have six letters now, so they’re much harder to guess.
+
+**Fixed**
+- Hanging puppets: every string ends at that puppet’s own wrists and head, on every rack, in the shop window and at the counter. Strings on what you hold stay on it while it turns.
+- Boiler and stove pipes go through the ceiling however high it is. The dumbwaiter hangs on a rope and a wheel instead of a loose pole, the easel stands the right way up, and the red book stands on its shelf.
+- Beds and other furniture keep well clear of the stairs, at the top and at the bottom.
+- With both arms limp you really carry things in your teeth, like the game said.
+
+</details>
+
+<details>
 <summary><b>Version 33</b>, December 29, 2026: your strings are your health, a faster ride home, and rooms that make sense</summary>
 
 **New**
