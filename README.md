@@ -20,13 +20,37 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 
 - Voices go straight from player to player whenever they can. If two networks won’t connect directly, a relay server passes the sound along, encrypted, so the relay can’t listen in. Nobody’s voice is ever recorded. One monster repeats short bits of what you said; those stay in memory while you play, and you can switch that off in Settings, Sound.
 - You can turn on **Clips** in Settings. Then one key saves the last few seconds as a video on your own computer. It has the game’s picture and sound, never anyone’s voice, and it isn’t sent anywhere.
+- What people type is filtered: slurs are always blocked, and curse words too unless you switch that off for yourself in Settings, Sound. The filter only covers typed words and names. It can’t bleep a microphone, but you can mute a player.
 - Only people in your room can hear you. Once everyone is in, untick **Let new friends in** (press Esc) to lock the room.
+- Like any game where players connect directly, people in your room could find out your internet address. Share room links with friends, not in public.
+- A free public service, PeerJS, introduces the players to each other and runs that relay. A Google server helps each browser work out its own address. Neither gets your save, and neither can hear you.
 
 ## What’s changed
 
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 35</b>, December 29, 2026: your puppet talks, rooms that misbehave, and a much sillier him</summary>
+
+**New**
+- **Typing talks.** Press T, type something, and your puppet says it out loud in its own silly voice, with its mouth moving. Friends hear it from where you’re standing, quieter behind a wall. TYPE IN CAPITALS TO YELL. He can hear it too, and so can the Copycat, who will repeat it.
+- **Word filter.** Slurs are always blocked, for everybody, also spelled with numbers, dots or extra letters. Curse words are bleeped too, and you can switch that off for yourself in Settings, Sound. A blocked word shows as stars and comes out as a burp, a horn or something worse. Names go through the same filter. It works on typed words, not on microphones.
+- **Rooms that misbehave**, two or three things a night and never the same ones: a toilet you shouldn’t have flushed, a cabinet full of rubber ducks, a chair that was only decoration, a radio with elevator music, a vending machine to kick, towers of boxes, a painting that has had enough, a very loud microwave, a closet with everything in it, and a door with far too much drama.
+- **Rare nights.** Now and then the building has something truly stupid in it. We’re not saying what.
+- **He’s sillier.** When he thinks nobody’s around he mutters to himself, forgets what he came for, drinks terrible coffee, trips over nothing, yawns, and dances. He blames noises on raccoons and the pipes. Listen for him: it tells you where he is. He sees and hears exactly as well as before.
+- **New end of the night titles**, over 30 of them, from Bathroom bandit to Professional panic specialist, and a receipt that counts toilets disturbed, things dropped by accident, friends sabotaged and how far you carried that gnome.
+- **New sounds**: angels when you find something precious, a record scratch when he catches you sneaking, a tiptoe tune, panting after a long run, kazoos, and every puppet lands with its own noise (tin clangs, bones rattle, the chicken clucks).
+
+**Fixed**
+- Carts and cupboards no longer stand inside pipes on the wall. Checked over many maps in all six buildings, with a few more things of the same kind: signs in the casino, tags in the shop, pictures behind tall furniture.
+- The dumbwaiter takes you with whatever you’re holding, and your full bag. Crouch and press E to send only the thing.
+- Thread: a full pocket (4) leaves the rest lying there for later or for a friend, and it says “2 of 4” when you pick one up.
+- Doors no longer flap back and forth when he stands in them, and he no longer stops for ages behind something big. He kicks it aside or steps over it.
+- Speech bubbles aren’t cut off by strings and furniture any more, and don’t shine through walls.
+
+</details>
+
+<details>
 <summary><b>Version 34</b>, December 29, 2026: goofier puppets, real falls, silly loot, and last nights you can win alone</summary>
 
 **New**
@@ -344,7 +368,7 @@ Drag everything from the new zip onto **Add file, Upload files**, then click **C
 
 ## Libraries
 
-[three.js](https://threejs.org) and [PeerJS](https://peerjs.com), both MIT licensed. Fonts: Caveat Brush, Bowlby One and Oswald, SIL Open Font License.
+[three.js](https://threejs.org) and [PeerJS](https://peerjs.com), both MIT licensed. The word filter was made with the help of the [naughty-words](https://github.com/LDNOOBW/naughty-words-js) list (CC BY 4.0) and a few MIT licensed ones. The talking voice is our own, using letter-to-sound rules the US Naval Research Laboratory published in 1976. Fonts: Caveat Brush, Bowlby One and Oswald, SIL Open Font License.
 
 ## Sounds
 
