@@ -8,11 +8,11 @@ You are a puppet. Rob the puppet maker in the dark, alone or with up to three fr
 
 - Works in Chrome or Edge on a computer, with a keyboard and mouse or a controller. Wear headphones.
 - Nothing to install and no account.
-- There is a casino hidden in the theatre. It only ever uses the game’s pretend money. Nothing in the game can be bought with real money.
+- There is a casino hidden in the theater. It only ever uses the game’s pretend money. Nothing in the game can be bought with real money.
 
 ## Play with friends
 
-One person clicks **Host a game**, then **New run**, and sends the invite link. Press Esc in the game to copy the link again. The host has to keep the game open. Everyone needs the same version, so refresh after an update.
+One person clicks **Host a game**, then **New run**, and sends the invite link. Press Esc in the game to copy the link again. If the host leaves, a friend takes over and the night carries on. Everyone needs the same version, so refresh after an update.
 
 ## Is it safe?
 
@@ -30,6 +30,34 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 37</b>, December 29, 2026: the shut-down fair, and codes to play the same map again</summary>
+
+**New**
+- **A new building: the shut-down fair.** Arcade, hall of mirrors, prize stall, ghost train, candy kitchen, bumper garage, fortune tent, clown quarters and more, with their own furniture. It turns up on the wall like the others.
+- **The carousel still runs.** Pull the lever and the whole floor turns, with the organ playing. Stand on it and you ride along, and so does whatever is lying there. Everybody hears it. He comes to look, and if he stands on it too long he gets very dizzy.
+- **A hammer game** that measures how strong a puppet is. The answer is usually noodle. **Madame Zipper** knows which room he’s in, or where something shines. Sometimes she just talks.
+- **Four new things to steal at the fair:** a goldfish in a bag, a giant lollipop somebody already started, a strongman’s dumbbell and the grand prize bear.
+- **Map codes.** Every map has a short code. It’s in the Esc menu, on the results after a night, and in bug reports. Type one in under **Play alone** or **Host a game** and you get that exact building, as often as you like. Send a friend the map that got you.
+
+**Changed**
+- The puppets hanging in the lobby stay still now. They don’t follow you, shake their heads or scream. On a job they still do.
+- The wind-up teeth stay away longer each time you pry them off, and crows calm down for longer after you’ve scared them.
+- It says “In the bag, 2 of 3” when you put something in.
+- The results fit on small screens.
+
+**Fixed**
+- The chapel is whole again. From the garden its roof and corners could disappear, and you looked straight through it. The shed and the greenhouse had the same problem.
+- The stage in the auditorium no longer loses its floor when you look away from the middle. The same for big tables and belts that stand across two squares.
+- The big window you escape through shows the night outside properly in every direction. In half of the buildings the sky was smeared.
+- The card players sit on stools and hold their cards.
+- Sinks, mirrors and stalls don’t hang across a beam, stalls stand flush against each other, the stair posts stand on their own step, theater doors fill their frame and have a brass plate, and shed windows have a whole frame.
+- Nothing stands in front of the chapel’s stained glass or its bell rope.
+- The wooden puppet’s blue sash goes around its chest instead of through it, and the sack puppet’s patch sits on its belly.
+- Things that misbehave no longer stand partly inside a radiator or a box.
+
+</details>
+
+<details>
 <summary><b>Version 36</b>, December 29, 2026: the night carries on without the host, rooms with corridors and alcoves, and strange little scenes</summary>
 
 **New**
@@ -113,7 +141,7 @@ Every version, newest first. Click one to open it.
 **Changed**
 - Calling the ride takes less than a second. Hold E anywhere near the pad or its button, with anything in your hands, and a bar shows how far you are. Letting go for a moment doesn’t start it over, and loot still waiting on the pad counts toward the goal. If he’s close, the bell makes him jump.
 - Rooms are furnished like rooms. Kitchens have their counters in one line, bathrooms have a stall or a tub and one sink, bedrooms have a bed with a table next to it, and studies have a desk with a chair. No more toilets in the middle of the floor or two of the same thing side by side.
-- You start in the theatre facing the jobs.
+- You start in the theater facing the jobs.
 - Menus grow on big screens, the host card fits on a laptop, and the end screen shows how you did first, with a button back to the menu.
 
 **Fixed**
@@ -154,7 +182,7 @@ Every version, newest first. Click one to open it.
 
 **New**
 - You can take things back out of your bag. With empty hands, press E and the cheapest thing comes out. With a full bag, E swaps what you’re holding for the cheapest thing inside.
-- **Play alone** starts in the theatre lobby, so you can pick your job first.
+- **Play alone** starts in the theater lobby, so you can pick your job first.
 - The goal is lower when you play alone (about half on night 1) and a little lower for two players on the first nights.
 
 **Fixed**
@@ -273,9 +301,9 @@ Every version, newest first. Click one to open it.
 </details>
 
 <details>
-<summary><b>Version 22</b>, December 26: the old theatre</summary>
+<summary><b>Version 22</b>, December 26: the old theater</summary>
 
-- The lobby is an old theatre with a disco, a bowling alley and other hidden rooms.
+- The lobby is an old theater with a disco, a bowling alley and other hidden rooms.
 - A casino with roulette, blackjack and hold’em. Pretend money only.
 - One shared pot of money for the team.
 - Things bump, tumble, chip and smash.
