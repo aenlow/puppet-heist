@@ -20,7 +20,7 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 
 - Voices go straight from player to player whenever they can. If two networks won’t connect directly, a relay server passes the sound along, encrypted, so the relay can’t listen in. Nobody’s voice is ever recorded. One monster repeats short bits of what you said; those stay in memory while you play, and you can switch that off in Settings, Sound.
 - You can turn on **Clips** in Settings. Then one key saves the last few seconds as a video on your own computer. It has the game’s picture and sound, never anyone’s voice, and it isn’t sent anywhere.
-- What people type is filtered: slurs are always blocked, and curse words too unless you switch that off for yourself in Settings, Sound. The filter only covers typed words and names. It can’t bleep a microphone, but you can mute a player.
+- What people type is filtered: slurs are always blocked, and curse words too unless you switch that off for yourself in Settings, Sound. The filter only covers typed words and names. It can’t bleep a microphone, but you can mute a player. The voice that reads typed words aloud is one that’s already on your computer, so those words aren’t sent to anybody else.
 - Only people in your room can hear you. Once everyone is in, untick **Let new friends in** (press Esc) to lock the room.
 - Like any game where players connect directly, people in your room could find out your internet address. Share room links with friends, not in public.
 - A free public service, PeerJS, introduces the players to each other and runs that relay. A Google server helps each browser work out its own address. Neither gets your save, and neither can hear you.
@@ -30,6 +30,50 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 38</b>, December 30, 2026: three new monsters, real stakes, and a shop with things you want</summary>
+
+**New**
+- **Three new monsters.** The light-fingered glove steals out of your bag and runs: catch it. Nanny Hush carries loud puppets to bed. The strongman charges, and a friend has to pull you out of his grip. More of them turn up every night, and with friends several can be after you at once.
+- **The copycat is always there on night 4,** the strongman always on the last heist.
+- **Pump-up arms:** you lift like two and throw much harder. **Firework pack:** one enormous jump.
+- **Blow-up double, stink bomb and bubble wrap** in the shop, and for the whole crew a **tip-off** (marks on the map where something good is) and a **sewing box**.
+- **Take parts and lessons off again:** the wardrobe has a new tab, Upgrades. You get half the money back.
+- **Fuller walls:** shelves, tools, clocks, blind mirrors, coats, jars of eyes and a few heads he is proud of.
+
+**Harder, but fair**
+- The goal is a much bigger share of what is in the building, and one lucky find can’t pay for the whole night. The more you take past the goal, the angrier he gets.
+- **No time limit any more.** Six o’clock no longer ends the night, but he gets worse every minute after it. The short “Early bird” night and No strings attached still end.
+- If so much is broken that you can’t reach the goal any more, the game says so and takes you home, instead of letting you search an empty house.
+- More monsters every night, up to five kinds.
+- Strings are worth something. Tying one costs a thread. Without thread everybody has two shoelaces a night, and those hold badly.
+- Getting a friend back leaves them with two strings, not four. At the pad it also costs a tenth of the goal. One bought part stays behind on one of his racks, and you can take it back from there.
+- Sitting under a table only hides you if it’s dark, you sit still and he didn’t see you crawl in.
+- You never get the same building twice in a row.
+
+**Changed**
+- **Carrying big things together works.** Everybody’s pull counts, from any side. More puppets are faster, it turns itself through doors, and at the pad it slides to the middle.
+- The boxing glove has to wind up again after a hit. It’s a last resort now, not a habit.
+- The second pad is as far away as it can be.
+- Removed because nobody bought them: stretchy arm, lighthouse hand, owl head, umbrella, fishing rod, whoopee cushion, better grip, spare string and warning bell. If you had one, you get the money back.
+- **Five voices instead of a long list:** Puppet, Helium, Giant, Old radio and Just me, all cleaner.
+- **Typed words are read in a clear voice,** louder, and one after the other instead of cutting each other off. If you liked the old one: Settings, Sound.
+- Swinging on the rope is much smoother.
+- Fewer messages. The ones that only describe what you can see are gone after a couple of times.
+- How many of a thing you can carry is the same everywhere, and it says so.
+- **Bug reports are new for each night** and say what happened: who was chased and by what, when the goal was met, where somebody got stuck, what was left behind.
+
+**Fixed**
+- The list on Tab could stay on the screen and cover the menu. Tap Tab to open and close it, or hold it. Esc always closes it.
+- Friends no longer stand in front of you in the wardrobe, and your puppet doesn’t spin around with every change.
+- The flickering rug in the lobby, and flickering surfaces on furniture, floors and shelves in every building.
+- The blackjack table is a real half circle with room for everybody, and cards no longer glow.
+- You could look through a gap between two archways, and into the sleeves and elbows of some puppets.
+- When you are out and flying around, rooms no longer vanish.
+- “The His Bedroom” is now his bedroom.
+
+</details>
+
+<details>
 <summary><b>Version 37</b>, December 29, 2026: the shut-down fair, and codes to play the same map again</summary>
 
 **New**
