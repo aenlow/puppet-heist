@@ -20,7 +20,7 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 
 - Voices go straight from player to player whenever they can. If two networks won’t connect directly, a relay server passes the sound along, encrypted, so the relay can’t listen in. Nobody’s voice is ever recorded. One monster repeats short bits of what you said; those stay in memory while you play, and you can switch that off in Settings, Sound.
 - You can turn on **Clips** in Settings. Then one key saves the last few seconds as a video on your own computer. It has the game’s picture and sound, never anyone’s voice, and it isn’t sent anywhere.
-- What people type is filtered: slurs are always blocked, and curse words too unless you switch that off for yourself in Settings, Sound. The filter only covers typed words and names. It can’t bleep a microphone, but you can mute a player. The voice that reads typed words aloud is one that’s already on your computer, so those words aren’t sent to anybody else.
+- What people type is filtered: slurs are always blocked, and curse words too unless you switch that off for yourself in Settings, Sound. The filter only covers typed words and names. It can’t bleep a microphone, but you can mute a player. The game says typed words out loud with its own puppet voice, right on your computer, so those words aren’t sent to a voice service.
 - Only people in your room can hear you. Once everyone is in, untick **Let new friends in** (press Esc) to lock the room.
 - Like any game where players connect directly, people in your room could find out your internet address. Share room links with friends, not in public.
 - A free public service, PeerJS, introduces the players to each other and runs that relay. A Google server helps each browser work out its own address. Neither gets your save, and neither can hear you.
@@ -30,6 +30,24 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 38.1</b>, December 30, 2026: fixes only</summary>
+
+**Fixed**
+- **The tutorial works again.** Version 38 ended it after a few seconds with “not enough left”. All twelve steps can be finished, and it only counts as learned once you finish it.
+- **The stairs are no longer a safe spot.** He can cut and grab you anywhere on the stairs, and a friend playing as him can too. Only hanging on a string keeps you out of reach. A chase now always ends after a while, however close he is.
+- **Quitting in the middle of a night isn’t a free do-over any more.** The first minute is free. After that it counts as a lost night: he keeps a part, used-up toys stay used up and cut strings stay cut. That goes for quitting, refreshing and closing the tab. A friend who leaves and comes back returns as they were.
+- **The funny voice is back.** Typed words are said by a puppet again, not by a computer. Long words stay long: WEEEEEE.
+- Settings, Keys shows the toys that are really in the game.
+- In Settings only the box itself changes a setting, and the tabs no longer jump around.
+- The title, the host page and the menus fit small windows, and the letters of the title have even gaps.
+- When the host leaves and the room carries on, it says so. Before it said the room was closed.
+- Playing alone, it no longer talks about “the team”. No strings attached has its own heading in the lobby. Notes from one place don’t stay on the screen in the next.
+- Every toy shows its price, the replay no longer puts puppets inside each other, and “Go easy on me” is explained the same way everywhere.
+- Bug reports show the goal and the money in the same dollars.
+
+</details>
+
+<details>
 <summary><b>Version 38</b>, December 30, 2026: three new monsters, real stakes, and a shop with things you want</summary>
 
 **New**
