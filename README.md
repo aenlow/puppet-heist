@@ -30,6 +30,58 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 43</b>, December 30, 2026: carrying is the game, rooms with a purpose, nights that go wrong</summary>
+
+**Carrying**
+- **Your bag holds two things.** Everything else hangs from your strings, so what to take is a real choice.
+- **Fewer boxes, and most of them hold something.** About 45 in a building instead of nearly 80.
+- **More loot is big, and big things swing.** Run them into a door frame and they lose value. Heavy things also make your steps louder.
+- **More pianos, clocks and armor the more friends you bring.** You need each other for those.
+- **He hears the winch from far away, and he cuts its rope** if he gets there first.
+- **The glass case.** Once you have the goal, a glass case springs open far from the pad. What is in it pays in full and opens things for later runs. Lifting it wakes the whole house. Leaving without it is always safe.
+- When the hand pays out, you see whose loot it was, and good loot sounds better.
+
+**Rooms**
+- **Loot lies where it belongs.** Teapots in the kitchen, trophies in the gallery. The wanted list names the room.
+- **The best things are hardest to get away with:** far from the pad, in rooms with one door.
+- **Every building has its own thing now.** A ballroom that plays a waltz, an assembly line that never stopped, a floor that turns, an elevator he uses too, and strings with bells on.
+- Fuller rooms, with something in the middle you can’t see past, and only things that belong there. No more barrels in the bedroom or a gramophone in the coal hole.
+- **The puppet scenes stand where they make sense:** the class in a study or a nursery, the tea party in a bedroom or a parlor, always against a wall.
+- **A dozen hiding places instead of two dozen,** and never more than two in a room. Use the same one twice and he comes to look in it.
+
+**Nights that go wrong**
+- **From night 2, one thing goes wrong for everybody.** There are seven, and a gong warns you.
+- **Every monster gives a warning first.** The strongman roars, the hanging girl creaks, the glove taps its fingers.
+- Once he has seen somebody he stops joking, and the music drops out before a chase.
+- If you’re out, you can still point something out to your friends every 20 seconds.
+- After six the clock says how angry he is.
+- The stairs don’t save you from the monsters either.
+
+**The shop**
+- **Parts cost a third less, toys about half.** Everybody can afford something after the first night.
+- **Four lessons instead of twenty-five small ones,** and you notice every one. What you paid for the old ones is back in your pot.
+- **Your own chips at the tables.** They never touch the team’s money.
+- **Stars open things:** two buildings, eight strange nights and four parts. The book of tricks says what comes next.
+
+**No strings attached**
+- Seven minutes a turn, points mostly for cuts, and the scoring is on the screen the whole time.
+- He only scores for what he cuts, so waiting by the door gets him nothing.
+
+**Fixed**
+- “You need two good arms” now says how to mend them.
+- The note about refunds showed no amount.
+- In some buildings you couldn’t play dead, because there was no coat rack.
+- Every box and every hiding place can be reached now.
+- The tutorial could get stuck if you put something in your bag while standing on the pad.
+- Stand still on the pad and what you’re holding goes on it too, whichever way you face.
+- **Grabbing your strings while running no longer whips you backwards.** You keep your speed and it fades.
+- Hopping along instead of running used no stamina at all. It’s still quick and a little cheaper than running, but not free.
+- Moths behaved badly after the host dropped out and a friend took over.
+- The jackpot wheel has a new stand, with its legs under the wheel.
+
+</details>
+
+<details>
 <summary><b>Version 38.1</b>, December 30, 2026: fixes only</summary>
 
 **Fixed**
