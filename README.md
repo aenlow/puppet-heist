@@ -30,6 +30,36 @@ It is a web page. It installs nothing, asks for no account, and can't touch file
 Every version, newest first. Click one to open it.
 
 <details open>
+<summary><b>Version 43.1</b>, December 31, 2026: no more clock, an alarm on the glass case, toys with full hands</summary>
+
+**No time limit**
+- **The clock is gone.** A normal night never ended at sunrise anyway, it only looked that way. Now the top right says how he is: calm, suspicious, angry or furious.
+- **Stay long and he gets faster,** one step at a time, with a warning each time. Leaving is your choice.
+- Only Early bird nights, dares against the clock, No strings attached and the final run for the exit still count down.
+
+**The glass case**
+- **You can smash it.** Hold your use button on it, throw something at it or shoot it with the cork gun.
+- **Then the alarm goes off.** Get to the red box on the wall before the countdown ends and pull the lever, or the whole house wakes up. Waiting until you reach the goal is still free.
+
+**Toys**
+- **Toys work with your hands full.** You keep hold of what you carry. One click uses the toy, the other puts it away.
+- Bubble wrap wraps the thing you are holding.
+- **A new cork gun,** with a brass horn and a hopper full of corks.
+
+**Fixed**
+- **Doors that take you up or down:** you come out facing the room, and the curtain stays shut behind you until you walk away or push into it on purpose.
+- Beds stand with the headboard against the wall. The coat stand, the shop awning, the stage microphone, the small round table, the rubber glove, the dumbbell and the dented can were redone.
+- Things on shelves no longer lose value by themselves in the first second.
+- No strings attached no longer picks a friend whose connection just dropped. If the last one still waiting for a turn leaves, the match ends and the points are read out.
+- **He could get stuck listening at a door** that a big clock or a piano was leaning on. Now he turns toward a noise next to him, and if you keep shoving something at his doorway he boots it out of the way.
+- **Testing your microphone:** it listens first and plays it back after, so your browser doesn’t mistake your own voice for an echo.
+- Long messages no longer run over the map in a small window.
+
+**Thank you**
+- LICENSES.txt lists everything in the game that other people made, and the credits in the menu name them.
+</details>
+
+<details>
 <summary><b>Version 43</b>, December 30, 2026: carrying is the game, rooms with a purpose, nights that go wrong</summary>
 
 **Carrying**
@@ -531,10 +561,10 @@ Drag everything from the new zip onto **Add file, Upload files**, then click **C
 
 ## Libraries
 
-[three.js](https://threejs.org) and [PeerJS](https://peerjs.com), both MIT licensed. The word filter was made with the help of the [naughty-words](https://github.com/LDNOOBW/naughty-words-js) list (CC BY 4.0) and a few MIT licensed ones. The talking voice is our own, using letter-to-sound rules the US Naval Research Laboratory published in 1976. Fonts: Caveat Brush, Bowlby One and Oswald, SIL Open Font License.
+[three.js](https://threejs.org) and [PeerJS](https://peerjs.com), both MIT licensed. The word filter was made with the lists [naughty-words](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words) by LDNOOBW (CC BY 4.0, changed), profane-words and cuss. The talking voice is our own, using letter-to-sound rules the US Naval Research Laboratory published in 1976. Fonts: Caveat Brush, Bowlby One and Oswald, SIL Open Font License. Every licence in full is in [LICENSES.txt](LICENSES.txt).
 
 ## Sounds
 
-The music and many sound effects are made from recordings their makers released into the public domain (CC0), changed and mixed for this game. Thanks to: [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) by Versilian Studios and Sam Gossner, [Kenney](https://kenney.nl), and on OpenGameArt rubberduck, OwlishMedia, TokyoGeisha, AntumDeluge, HappiiGamer, Timopy, SketchMan3, zeroisnotnull, eXpl0it3r and themightyglider.
+The music and many sound effects are made from recordings their makers released into the public domain (CC0), changed and mixed for this game. Thanks to: [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE) by Versilian Studios and Sam Gossner, [Kenney](https://kenney.nl), and on OpenGameArt rubberduck, OwlishMedia, TokyoGeisha, AntumDeluge, HappiiGamer, Timopy, SketchMan3, zeroisnotnull, eXpl0it3r, TechNiCk and themightyglider.
 
 The game itself, with its art, music, writing and code, is not open source. All rights reserved. The CC0 recordings above stay free for everyone.
